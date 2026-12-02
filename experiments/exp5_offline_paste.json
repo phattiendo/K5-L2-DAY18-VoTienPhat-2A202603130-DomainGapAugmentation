@@ -1,0 +1,29 @@
+{
+  "note": "Từ exp3_simple_aug, thêm augmentation offline dán vật thể nhỏ (paste_car=3, paste_person=3, copies=2) lên ảnh thật để tăng mật độ người và xe nhỏ trên nền đường thật.",
+  "real": 3,
+  "synth": {
+    "count": 90,
+    "night": 0,
+    "min_car": 1,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {
+    "copies": 2,
+    "apply_to": "real",
+    "paste_car": 3,
+    "paste_person": 3,
+    "brightness": 0.15,
+    "contrast": 0.15
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

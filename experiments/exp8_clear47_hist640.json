@@ -1,0 +1,30 @@
+{
+  "note": "Kế thừa nền exp6_clear47_fda640 (freeze=10, imgsz=640, 800 bước, 47 ảnh ban ngày trời quang), thay FDA bằng histogram matching (style=hist) tránh quầng màu, thêm paste_person=2 lên ảnh synthetic và giảm mosaic=0.25 để cải thiện lớp person.",
+  "real": 4,
+  "synth": {
+    "count": 47,
+    "night": 0,
+    "rain": 0,
+    "fog": 0,
+    "min_car": 1,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 0.25
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist",
+    "paste_person": 2
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}

@@ -1,0 +1,96 @@
+{
+  "name": "exp5_offline_paste",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ exp3_simple_aug, thêm augmentation offline dán vật thể nhỏ (paste_car=3, paste_person=3, copies=2) lên ảnh thật để tăng mật độ người và xe nhỏ trên nền đường thật.",
+    "real": 3,
+    "synth": {
+      "count": 90,
+      "night": 0,
+      "min_car": 1,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5
+    },
+    "offline": {
+      "copies": 2,
+      "apply_to": "real",
+      "paste_car": 3,
+      "paste_person": 3,
+      "brightness": 0.15,
+      "contrast": 0.15
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 90,
+    "augmented": 60
+  },
+  "device": "cpu",
+  "train_seconds": 685,
+  "labels": "f12a6d40321e",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 16,
+        "fp": 17,
+        "ap50": 41.0,
+        "recall": 61.5,
+        "precision": 48.5
+      },
+      "car": {
+        "support": 105,
+        "tp": 69,
+        "fp": 18,
+        "ap50": 73.7,
+        "recall": 65.7,
+        "precision": 79.3
+      },
+      "all": {
+        "support": 131,
+        "tp": 85,
+        "fp": 35,
+        "ap50": 57.4,
+        "recall": 64.9,
+        "precision": 70.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 2,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 91.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 4,
+        "ap50": 99.6,
+        "recall": 100.0,
+        "precision": 92.3
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "note": "Lọc 90 ảnh synthetic ban ngày có ô tô (loại xe buýt và box lỗi qua synth_exclude.txt) và lặp ảnh thật 3 lần để cân bằng tỉ lệ 90:90.",
+  "real": 3,
+  "synth": {
+    "count": 90,
+    "night": 0,
+    "min_car": 1,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

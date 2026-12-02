@@ -1,0 +1,24 @@
+{
+  "note": "Từ exp3_simple_aug, bổ sung augmentation nâng cao ghép ảnh (mosaic 0.8 và mixup 0.1) để trộn bối cảnh thật-mô phỏng và tăng mật độ vật thể nhỏ ở nhiều tỉ lệ.",
+  "real": 3,
+  "synth": {
+    "count": 90,
+    "night": 0,
+    "min_car": 1,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 0.8,
+    "mixup": 0.1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

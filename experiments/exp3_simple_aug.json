@@ -1,0 +1,22 @@
+{
+  "note": "Từ nền exp2_synth_day90, chỉ bật augmentation đơn giản (fliplr, hsv, translate, scale) để tăng khả năng tổng quát hóa với ánh sáng, bóng râm và đa kích thước vật thể.",
+  "real": 3,
+  "synth": {
+    "count": 90,
+    "night": 0,
+    "min_car": 1,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

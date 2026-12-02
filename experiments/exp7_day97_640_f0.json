@@ -1,0 +1,23 @@
+{
+  "note": "Dùng toàn bộ 97 ảnh synthetic ban ngày sạch (bỏ FDA tránh quầng màu, tăng gấp đôi số mẫu person so với exp6), cân bằng với real=3, giữ mosaic 0.5 + augmentation đơn giản, imgsz=640, iterations=800 và mở khóa backbone (freeze=0).",
+  "real": 3,
+  "synth": {
+    "count": 97,
+    "night": 0,
+    "min_car": 1,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

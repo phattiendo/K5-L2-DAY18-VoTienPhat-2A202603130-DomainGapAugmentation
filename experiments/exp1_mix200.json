@@ -1,0 +1,12 @@
+{
+  "note": "Trộn 30 ảnh thật với 200 ảnh synthetic chưa lọc để kiểm tra tác động của dữ liệu mô phỏng lên AP50 person và AP50 tổng trên ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
